@@ -1,5 +1,7 @@
 # Multi-Agent Workflow
 
+[English](README.en.md)
+
 一套可复用的多 Agent 协作规范：用户与 Hermes 定任务并批准，协调者（WorkBuddy 或 Claude Code）在 Orca 中派发 AGY 开发、Codex 独立审核，收齐原始结果卡后汇总，轮次结束停下交回用户验收。
 
 ## 为什么
